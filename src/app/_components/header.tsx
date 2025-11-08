@@ -1,5 +1,6 @@
 import { Leaf } from 'lucide-react';
 import Link from 'next/link';
+import { ThemeToggle } from '@/components/theme-toggle';
 
 const Header = () => {
   return (
@@ -12,9 +13,25 @@ const Header = () => {
           </h1>
         </Link>
         <nav className="hidden md:flex items-center space-x-6 text-sm font-medium">
-          <Link href="#market-data" className="text-foreground/80 hover:text-primary transition-colors">Market Data</Link>
-          <Link href="#analysis" className="text-foreground/80 hover:text-primary transition-colors">Analysis</Link>
-          <Link href="#history" className="text-foreground/80 hover:text-primary transition-colors">History</Link>
+          <Link
+            href="#market-data"
+            className="text-foreground/80 hover:text-primary transition-colors"
+          >
+            Market Data
+          </Link>
+          <Link
+            href="#analysis"
+            className="text-foreground/80 hover:text-primary transition-colors"
+          >
+            Analysis
+          </Link>
+          <Link
+            href="#history"
+            className="text-foreground/80 hover:text-primary transition-colors"
+          >
+            History
+          </Link>
+          <ThemeToggle />
         </nav>
       </div>
     </header>
